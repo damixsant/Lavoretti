@@ -1,0 +1,27 @@
+{
+  "app.title": "Lavoretti",
+  "nav.home": "Home",
+  "nav.jobs": "Lavori",
+  "nav.chat": "Chat",
+  "nav.profile": "Profilo",
+  "nav.payments": "Pagamenti",
+  "auth.login": "Accedi",
+  "auth.signup": "Registrati",
+  "auth.continueWithGoogle": "Continua con Google",
+  "auth.continueWithApple": "Continua con Apple",
+  "auth.email": "Email",
+  "auth.password": "Password",
+  "auth.role": "Seleziona ruolo",
+  "role.company": "Azienda",
+  "role.worker": "Lavoratore",
+  "home.title": "Lavori disponibili",
+  "filters.title": "Filtri",
+  "job.apply": "Candidati",
+  "settings.title": "Impostazioni",
+  "settings.language": "Lingua",
+  "settings.notifications": "Notifiche",
+  "settings.logout": "Esci",
+  "payments.title": "Pagamenti",
+  "reviews.title": "Recensioni"
+}
+

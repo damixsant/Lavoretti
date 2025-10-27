@@ -1,0 +1,27 @@
+{
+  "app.title": "Lavoretti",
+  "nav.home": "Accueil",
+  "nav.jobs": "Jobs",
+  "nav.chat": "Chat",
+  "nav.profile": "Profil",
+  "nav.payments": "Paiements",
+  "auth.login": "Se connecter",
+  "auth.signup": "S'inscrire",
+  "auth.continueWithGoogle": "Continuer avec Google",
+  "auth.continueWithApple": "Continuer avec Apple",
+  "auth.email": "Email",
+  "auth.password": "Mot de passe",
+  "auth.role": "Sélectionnez un rôle",
+  "role.company": "Entreprise",
+  "role.worker": "Travailleur",
+  "home.title": "Jobs disponibles",
+  "filters.title": "Filtres",
+  "job.apply": "Postuler",
+  "settings.title": "Paramètres",
+  "settings.language": "Langue",
+  "settings.notifications": "Notifications",
+  "settings.logout": "Déconnexion",
+  "payments.title": "Paiements",
+  "reviews.title": "Avis"
+}
+

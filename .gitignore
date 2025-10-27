@@ -1,0 +1,9 @@
+node_modules
+.next
+.turbo
+dist
+.env.local
+.env
+out
+*.log
+
